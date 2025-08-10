@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <link rel="stylesheet" href="style.css">
+  <title>Scripts - Técnicas</title>
+  <style>
+
+    
+    .page-title {
+      text-align: center;
+      font-size: 28px;
+      color: #004080;
+      margin-top: 20px;
+    }
+
+    .main-container {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      padding: 40px 20px;
+      max-width: 800px;
+      margin: auto;
+      align-items: stretch;
+    }
+
+    .category {
+      background-color: #0077cc;
+      color: white;
+      border-radius: 10px;
+      padding: 16px;
+      cursor: pointer;
+      transition: all 0.3s ease;
+    }
+
+    .category:hover {
+      background-color: orange;
+      transform: scale(1.01);
+    }
+
+    .category-title {
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    .sub-subcategories {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+
+    .subcategory {
+      background-color: #005fa3;
+      color: white;
+      border-radius: 8px;
+      padding: 12px;
+      margin: 8px 0;
+      transition: background-color 0.3s ease;
+      cursor: pointer;
+    }
+
+    .subcategory:hover {
+      background-color: orange;
+    }
+
+    .subcategory-title {
+      font-weight: bold;
+    }
+
+    .sub-boxes {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 8px;
+      padding-left: 16px;
+    }
+
+    .sub-box {
+      background-color: #5F6370;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 6px;
+      text-align: left;
+      transition: 0.3s;
+      cursor: pointer;
+      width: fit-content;
+    }
+
+    .sub-box:hover {
+      background-color: #6C86F0;
+      transform: scale(1.02);
+    }
+
+    .example {
+      margin-left: 20px;
+      background-color: #e0e0e0;
+      color: #000;
+      padding: 8px;
+      border-radius: 6px;
+      font-size: 14px;
+      display: none;
+      max-width: 700px;
+      position: relative;
+    }
+
+    .hidden {
+      display: none;
+    }
+
+    .copy-btn {
+      margin-top: 8px;
+      padding: 4px 8px;
+      background-color: #0077cc;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+      font-size: 12px;
+    }
+
+    .copy-btn:hover {
+      background-color: #005fa3;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h2 class="page-title">Técnicas</h2>
+    <div class="main-container">
+      
+      <div class="category">
+        <div class="category-title">Argumentação</div>
+        <div class="sub-boxes hidden">
+          <div class="sub-box">FINANCEIRO</div>
+          <div class="example">Ex: "Está em busca de bolsa, desconto, financiamento?"<br>Ex: "Já pesquisou sobre o FIES ou ProUni?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">LOCALIZAÇÃO/DISTÂNCIA</div>
+          <div class="example">Ex: "Qual a sua principal dificuldade com a distância?"<br>Ex: "Estuda ou trabalha longe da unidade?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">PRÓXIMO SEMESTRE</div>
+          <div class="example">Ex: "Está esperando por algo específico?"<br>Ex: "Prefere deixar para o meio do ano por algum motivo?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">DEIXA PARA DEPOIS</div>
+          <div class="example">Ex: "Já tentou se matricular antes?"<br>Ex: "O que te fez adiar sua decisão?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">INDECISÃO </div>
+          <div class="example">Ex: "Tem dúvida entre quais cursos?"<br>Ex: "O que te atrai em cada um deles?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+        </div>
+      </div>
+
+      <div class="category">
+        <div class="category-title">Sondagem</div>
+        <div class="sub-subcategories hidden">
+          <div class="subcategory">
+            <div class="subcategory-title">Recusa</div>
+            <div class="sub-boxes hidden">
+              <div class="sub-box">RECUSA - FINANCEIRA</div>
+              <div class="example">Ex: "Está difícil encaixar a mensalidade no orçamento?"<br>Ex: "Já viu as opções de bolsa/financiamento?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - DESEJA FINANCIAMENTO</div>
+              <div class="example">Ex: "Está buscando FIES, ProUni ou financiamento próprio?"<br>Ex: "Já fez a simulação?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - LOCALIZAÇÃO/DISTÂNCIA</div>
+              <div class="example">Ex: "Está longe da unidade?"<br>Ex: "Está considerando um curso EAD por isso?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - PRÓXIMO SEMESTRE</div>
+              <div class="example">Ex: "Por que deixar para depois?"<br>Ex: "Mudaria algo esperar até o semestre seguinte?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - DEIXAR PARA DEPOIS</div>
+              <div class="example">Ex: "Já tentou antes?"<br>Ex: "Está esperando alguma condição melhorar?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - INDECISÃO</div>
+              <div class="example">Ex: "Está entre quais opções?"<br>Ex: "Já conversou com alguém da área?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">RECUSA - NÃO TEM DOCUMENTAÇÃO</div>
+              <div class="example">Ex: "Qual documentação está faltando?"<br>Ex: "Precisa de ajuda para regularizar?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+            </div>
+          </div>
+
+          <div class="subcategory">
+            <div class="subcategory-title">Perfil</div>
+            <div class="sub-boxes hidden">
+              <div class="sub-box">Perfil 1: Motivação e Sonho</div>
+              <div class="example">Ex: "O que te atraiu para a área da medicina?"<br>Ex: "Qual seu maior sonho ao se tornar médico(a)?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">Perfil 2: Histórico e Experiência</div>
+              <div class="example">Ex: "Já tentou entrar em medicina antes?"<br>Ex: "O que te fez buscar online agora?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">Perfil 3: Barreiras e Desafios Atuais</div>
+              <div class="example">Ex: "Quais são seus principais desafios para estudar?"<br>Ex: "Tempo, distância, financeiro?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">Perfil 4: Expectativas sobre o Curso Online</div>
+              <div class="example">Ex: "O que você espera de um curso de medicina online?"<br>Ex: "Tem dúvidas sobre qualidade ou reconhecimento?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+              <div class="sub-box">Perfil 5: Disponibilidade e Comprometimento</div>
+              <div class="example">Ex: "Quanto tempo consegue estudar por semana?"<br>Ex: "Tem disciplina para estudar de forma autônoma?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="category">
+        <div class="category-title">Coleta de Dados</div>
+        <div class="sub-boxes hidden">
+          <div class="sub-box">Exemplo 1</div>
+          <div class="example">Ex: "Você já possui curso superior?"<br>Ex: "Está com documentos em mãos?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">Exemplo 2</div>
+          <div class="example">Ex: "Já tem ideia de qual turno prefere?"<br>Ex: "Prefere presencial ou EAD?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">Exemplo 3</div>
+          <div class="example">Ex: "Vai usar ProUni, FIES ou pagar particular?"<br>Ex: "Já consultou valores?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">Exemplo 4</div>
+          <div class="example">Ex: "Tem alguém ajudando com essa decisão?"<br>Ex: "Já conversou com familiares?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+          <div class="sub-box">Exemplo 5</div>
+          <div class="example">Ex: "Está cursando o ensino médio?"<br>Ex: "Vai concluir este ano?"<br><button class="copy-btn" onclick="copyText(this)">Copiar</button></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <script>
+    const categories = document.querySelectorAll(".category-title");
+    categories.forEach(cat => {
+      cat.addEventListener("click", () => {
+        const sub = cat.nextElementSibling;
+        if (sub) sub.classList.toggle("hidden");
+      });
+    });
+
+    const subcategories = document.querySelectorAll(".subcategory-title");
+    subcategories.forEach(sub => {
+      sub.addEventListener("click", () => {
+        const subBox = sub.nextElementSibling;
+        if (subBox) subBox.classList.toggle("hidden");
+      });
+    });
+
+    const subBoxes = document.querySelectorAll(".sub-box");
+    subBoxes.forEach(box => {
+      box.addEventListener("click", () => {
+        const next = box.nextElementSibling;
+        if (next && next.classList.contains("example")) {
+          next.style.display = next.style.display === "block" ? "none" : "block";
+        }
+      });
+    });
+
+    function copyText(btn) {
+      const text = btn.parentElement.innerText.replace("Copiar", "").trim();
+      navigator.clipboard.writeText(text).then(() => {
+        btn.innerText = "Copiado!";
+        setTimeout(() => {
+          btn.innerText = "Copiar";
+        }, 2000);
+      });
+    }
+  </script>
+</body>
+</html>

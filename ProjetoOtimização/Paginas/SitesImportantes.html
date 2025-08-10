@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sites Importantes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Meu Sistema de Trabalho</div>
+        <div class="usuario">Usuário: <span id="nome-usuario">Carregando...</span></div>
+    </header>
+
+    <div class="top-bar">
+        <div class="slot" id="div1"></div>
+        <div class="slot" id="div2"></div>
+        <div class="slot" id="div3"></div>
+    </div>
+
+    <nav>
+        <a href="Home.html" class="voltar-home">← Voltar</a>
+    </nav>
+
+    <main>
+        <section class="content-options" id="sites-importantes">
+            <h2>Sites Importantes</h2>
+            <a href="https://assinador.somosb4.com.br/private/folders" target="_blank" class="site-link" id="site-b4">B4</a>
+            <a href="https://smartshare.animaeducacao.com.br/smartshare/" target="_blank" class="site-link" id="site-smartshare">Smartshare</a>
+            <a href="https://www.ilovepdf.com/pt/editar-pdf" target="_blank" class="site-link" id="site-ilovepdf">IlovePDF</a>
+
+        </section>
+    </main>
+
+    <footer>
+        &copy; 2025 - Ferramenta de Trabalho Pessoal
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const usuario = "João da Silva"; // Substituir com valor do backend no futuro
+            document.getElementById("nome-usuario").textContent = usuario;
+        });
+    </script>
+
+</body>
+</html>
